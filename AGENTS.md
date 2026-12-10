@@ -4,7 +4,8 @@
 
 Documentation repo for the Asm198x assembler family. Part of the `asm198x` org
 container; see [`../AGENTS.md`](../AGENTS.md) for the org layout and
-[`../../AGENTS.md`](../../AGENTS.md) for the 198x umbrella.
+the umbrella's project context (private; not part of this repository) for the
+198x umbrella.
 
 ## Scope
 
@@ -16,8 +17,11 @@ container; see [`../AGENTS.md`](../AGENTS.md) for the org layout and
 
 ## Not here
 
-- Hardware facts — those live in the umbrella primary library
-  [`../../reference/`](../../reference/) and syntheses, per
-  [`../../decisions/shared-hardware-reference-canon.md`](../../decisions/shared-hardware-reference-canon.md).
-- The binding architecture decision — umbrella
-  [`../../decisions/asm198x-and-shared-isa-spec.md`](../../decisions/asm198x-and-shared-isa-spec.md).
+- Hardware facts — those live in the project's private reference library and
+  syntheses, governed by the umbrella's decision *Shared Hardware Reference Canon*
+  (private; not part of this repository). The library is never cited by path;
+  cite the published source by name (title, publisher or author, year, page or
+  section).
+- The binding architecture decision — the umbrella's decision *Asm198x is a third
+  sibling, built on a shared declarative ISA-spec layer* (private; not part of
+  this repository).
