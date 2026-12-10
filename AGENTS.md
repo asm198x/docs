@@ -4,8 +4,8 @@
 
 Documentation repo for the Asm198x assembler family. Part of the `asm198x` org
 container; see [`../AGENTS.md`](../AGENTS.md) for the org layout and
-the umbrella's project context (private; not part of this repository) for the
-198x umbrella.
+the 198x family's shared project context (private; not part of this
+repository) for the family as a whole.
 
 ## Scope
 
@@ -18,10 +18,10 @@ the umbrella's project context (private; not part of this repository) for the
 ## Not here
 
 - Hardware facts — those live in the project's private reference library and
-  syntheses, governed by the umbrella's decision *Shared Hardware Reference Canon*
+  syntheses, governed by the 198x family's decision *Shared Hardware Reference Canon*
   (private; not part of this repository). The library is never cited by path;
   cite the published source by name (title, publisher or author, year, page or
   section).
-- The binding architecture decision — the umbrella's decision *Asm198x is a third
+- The binding architecture decision — the 198x family's decision *Asm198x is a third
   sibling, built on a shared declarative ISA-spec layer* (private; not part of
   this repository).
